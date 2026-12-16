@@ -10,7 +10,7 @@ import os
 
 metrics = None
 
-app = FastAPI(title="PaddleOCRVL API")
+app = FastAPI(title="PaddleOCR-VL 1.6 API")
 
 pipeline = None
 parser = None
@@ -25,7 +25,7 @@ async def startup_event():
     global pipeline, parser
 
     pipeline = PaddleOCRVL(
-        vl_rec_api_model_name="PaddlePaddle/PaddleOCR-VL-1.5",
+        pipeline_version="v1.6",
         markdown_ignore_labels=None
     )
 
